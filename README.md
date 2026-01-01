@@ -1,1 +1,1 @@
-This past semester , my team and I analyzed real world data on Himilayan Expeditions to explore what impacts expedition success. 
+This past semester , my team and I analyzed real world data on Himilayan Expeditions to explore what impacts expedition success. The data included factors such as year, season, route, sponsor, and outcome. We used data cleaning and exploratory data analysis along with methods including Logistic regression and decision tree models. This was done in CIS 331- Data Analysis Tools and Techniques from Aguest 25 to December 13.
